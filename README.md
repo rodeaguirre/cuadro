@@ -27,7 +27,7 @@ NVIDIA encoder when available, otherwise libx264.
 No coding needed. In [Claude Code](https://claude.com/claude-code) (desktop app or terminal), install the plugin once:
 
 ```
-/plugin install cuadro --marketplace OWNER/cuadro
+/plugin install cuadro --marketplace rodeaguirre/cuadro
 ```
 
 Then just ask: *"Make me a 15-second reel about why cats knock things off tables."*
