@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cuadro"
+version = "0.1.0"
+description = "Code-first animated video: write a scene in Python, get a verified MP4 with captions, cover and original sound."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "pillow>=10.0"]
+keywords = ["video", "animation", "motion-graphics", "ffmpeg", "raymarching", "sdf", "reels"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Video",
+  "Topic :: Multimedia :: Graphics :: 3D Rendering",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+cuadro = "cuadro.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cuadro*"]
+
+[tool.setuptools.package-data]
+cuadro = ["fonts/*"]

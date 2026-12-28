@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# render output
+out/
+export/
+frames/
+control/
+audio_mix/
+*.mp4
+*.wav
