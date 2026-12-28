@@ -1,6 +1,6 @@
 # Video types
 
-Four starter projects, each in `examples/` and available with
+Four starter projects, each in `cuadro/examples/` and available with
 `cuadro new <name> --type <type>`.
 
 | Type | Example | Format | Built from |

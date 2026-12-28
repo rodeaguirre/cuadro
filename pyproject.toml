@@ -28,4 +28,4 @@ cuadro = "cuadro.cli:main"
 include = ["cuadro*"]
 
 [tool.setuptools.package-data]
-cuadro = ["fonts/*"]
+cuadro = ["fonts/*", "examples/*/*.py"]

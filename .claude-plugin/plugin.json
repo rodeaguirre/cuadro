@@ -1,0 +1,17 @@
+{
+  "name": "cuadro",
+  "version": "0.1.0",
+  "description": "Make short animated videos by talking to Claude: reels, square posts, explainers and small 3D scenes, with captions, cover and original sound. Rendered on your computer with Python and FFmpeg.",
+  "author": {
+    "name": "cuadro contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "animation",
+    "reels",
+    "motion graphics",
+    "ffmpeg"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

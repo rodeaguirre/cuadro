@@ -1,0 +1,14 @@
+{
+  "name": "cuadro",
+  "owner": {
+    "name": "cuadro contributors"
+  },
+  "plugins": [
+    {
+      "name": "cuadro",
+      "source": "./",
+      "description": "Make short animated videos by talking to Claude: reels, square posts, explainers and small 3D scenes."
+    }
+  ],
+  "description": "cuadro: make short animated videos with Claude."
+}

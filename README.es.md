@@ -21,6 +21,16 @@ explicativos 16:9 y escenas 3D chicas.
   máster → verificación técnica → revisión de una persona. Detalle en
   [docs/process.md](docs/process.md) (en inglés).
 
+## Con Claude, sin programar
+
+En Claude Code (la app de escritorio o la terminal), instalá el complemento una vez:
+
+```
+/plugin install cuadro --marketplace OWNER/cuadro
+```
+
+Después pedí, por ejemplo: «Haceme un reel de 15 segundos sobre por qué los gatos tiran cosas de la mesa». Claude revisa que estén Python y FFmpeg (y ofrece instalarlos), te hace unas preguntas cortas, te muestra tres imágenes para aprobar, hace una prueba de 7 segundos y después el video final con subtítulos, portada y sonido. Todo corre en tu computadora y no se sube nada.
+
 ## Uso rápido
 
 ```bash

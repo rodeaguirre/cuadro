@@ -20,9 +20,10 @@ from pathlib import Path
 
 from PIL import Image
 
+from . import __version__
 from . import verify as vf
 
-EXAMPLES = Path(__file__).resolve().parent.parent / "examples"
+EXAMPLES = Path(__file__).resolve().parent / "examples"
 TEMPLATES = {"story": "story_reel", "explainer": "data_explainer", "square": "announcement_square",
              "3d": "scene_3d"}
 
@@ -92,6 +93,7 @@ def cmd_verify(a):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="cuadro", description="Code-first animated video.")
+    ap.add_argument("--version", action="version", version=f"cuadro {__version__}")
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("new", help="start a project from a template")
     p.add_argument("name")

@@ -13,7 +13,7 @@ licences to track. You can also pass your own licensed track as a 48 kHz WAV wit
    pop, chime, step. Any function returning samples works too.
 3. **A score written against the picture:** `Video(audio=fn)` where
    `fn(duration)` returns a stereo array built with `Track`, placing notes on the same
-   frame numbers as the animation (see `examples/scene_3d/video.py`).
+   frame numbers as the animation (see `cuadro/examples/scene_3d/video.py`).
 
 ## Rules that reviewers asked for
 

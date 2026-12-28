@@ -13,3 +13,5 @@ control/
 audio_mix/
 *.mp4
 *.wav
+build/
+dist/

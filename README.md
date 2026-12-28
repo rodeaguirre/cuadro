@@ -22,7 +22,21 @@ scenes, all from the same parts.
 Requires Python 3.9+, NumPy, Pillow and FFmpeg on `PATH`. Runs on CPU; uses the
 NVIDIA encoder when available, otherwise libx264.
 
-## Install
+## Make a video by talking to Claude
+
+No coding needed. In [Claude Code](https://claude.com/claude-code) (desktop app or terminal), install the plugin once:
+
+```
+/plugin install cuadro --marketplace OWNER/cuadro
+```
+
+Then just ask: *"Make me a 15-second reel about why cats knock things off tables."*
+Claude checks that Python and FFmpeg are installed (and offers to install them),
+asks a few short questions, shows you three stills to approve, renders a
+7-second test and then the final video with captions, cover and sound. Everything
+runs on your computer; nothing is uploaded.
+
+## Install as a library
 
 ```bash
 git clone <this repository> cuadro
@@ -71,12 +85,12 @@ Start from a template instead: `cuadro new my-video --type story|explainer|squar
 
 | Folder | Type | |
 |---|---|---|
-| [examples/story_reel](examples/story_reel) | 9:16 story | an everyday question answered with one number |
-| [examples/data_explainer](examples/data_explainer) | 16:9 explainer | animated bar chart, counter, lower third |
-| [examples/announcement_square](examples/announcement_square) | 1:1 post | kinetic typography |
-| [examples/scene_3d](examples/scene_3d) | 9:16 3D short | ray-marched frames, occlusion proven by pixel counts, music scored to the timing |
+| [cuadro/examples/story_reel](cuadro/examples/story_reel) | 9:16 story | an everyday question answered with one number |
+| [cuadro/examples/data_explainer](cuadro/examples/data_explainer) | 16:9 explainer | animated bar chart, counter, lower third |
+| [cuadro/examples/announcement_square](cuadro/examples/announcement_square) | 1:1 post | kinetic typography |
+| [cuadro/examples/scene_3d](cuadro/examples/scene_3d) | 9:16 3D short | ray-marched frames, occlusion proven by pixel counts, music scored to the timing |
 
-The 3D example needs its frames first: `python examples/scene_3d/scene.py --width 540 --resume`.
+The 3D example needs its frames first: `python cuadro/examples/scene_3d/scene.py --width 540 --resume`.
 
 ## Docs
 
